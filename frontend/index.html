@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthAI - Smart Symptom Checker</title>
+    <meta name="description" content="AI-powered symptom checker for quick and reliable health insights">
+    <meta name="theme-color" content="#4361ee">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/css/chat.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="assets/css/animations.css" as="style">
+    <link rel="preload" href="styles.css" as="style">
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    
+    <!-- PWA -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="HealthAI">
+    <meta name="apple-mobile-web-app-title" content="HealthAI">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>Health<span class="text-gradient">AI</span></span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#home" class="nav-link active" data-page="home">Home</a>
+                <a href="#predict" class="nav-link" data-page="predict">Symptom Checker</a>
+                <a href="#about" class="nav-link" data-page="about">About</a>
+                <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+                <a href="#predict" class="btn btn-sm btn-primary">Check Symptoms</a>
+            </div>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="#home" class="mobile-nav-link active" data-page="home">
+            <i class="fas fa-home"></i> Home
+        </a>
+        <a href="#predict" class="mobile-nav-link" data-page="predict">
+            <i class="fas fa-stethoscope"></i> Symptom Checker
+        </a>
+        <a href="#about" class="mobile-nav-link" data-page="about">
+            <i class="fas fa-info-circle"></i> About
+        </a>
+        <a href="#contact" class="mobile-nav-link" data-page="contact">
+            <i class="fas fa-envelope"></i> Contact
+        </a>
+        <a href="#predict" class="btn btn-block btn-primary mt-2">
+        </a>
+    </div>
+
+    <!-- Main Content -->
+    <div id="app">
+        <!-- Hero Section -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1 class="hero-title animate-fade-in-up">
+                                Your Personal <span class="text-gradient">Health Assistant</span>
+                            </h1>
+                            <p class="hero-subtitle animate-fade-in-up delay-100">
+                                Get instant insights about possible health conditions based on your symptoms
+                            </p>
+                            <div class="hero-buttons animate-fade-in-up delay-200">
+                                <a href="#predict" class="btn btn-primary btn-lg btn-hover">
+                                    <i class="fas fa-stethoscope"></i> Check Symptoms Now
+                                </a>
+                                <a href="#about" class="btn btn-outline btn-lg">
+                                    <i class="fas fa-play-circle"></i> Watch Demo
+                                </a>
+                            </div>
+                        </div>
+                        <div class="hero-image">
+                            <div class="hero-img-container">
+                                <img src="https://img.icons8.com/clouds/500/000000/medical-doctor.png" 
+                                     alt="AI Health Assistant" 
+                                     class="hero-img floating">
+                                <div class="hero-shape shape-1"></div>
+                                <div class="hero-shape shape-2"></div>
+                                <div class="hero-shape shape-3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <section class="features-section section">
+                <div class="container">
+                    <div class="section-header text-center mb-5">
+                        <h2 class="section-title">Why Choose <span class="text-gradient">HealthAI</span>?</h2>
+                        <p class="section-subtitle">Experience the future of healthcare with our advanced AI technology</p>
+                    </div>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card card-hover animate-fade-in delay-100">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3>Quick Analysis</h3>
+                            <p>Get instant insights about your symptoms and possible conditions with our advanced AI technology.</p>
+                        </div>
+                        
+                        <div class="feature-card card-hover animate-fade-in delay-200">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Reliable Information</h3>
+                            <p>Backed by medical data and AI technology for accurate and trustworthy results you can rely on.</p>
+                        </div>
+                        
+                        <div class="feature-card card-hover animate-fade-in delay-300">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3>Mobile Friendly</h3>
+                            <p>Access your personal health assistant anytime, anywhere from any device with our responsive design.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Prediction Page -->
+        <section id="predict" class="page">
+            <div class="container">
+                <h1 class="section-title">AI Symptom Checker</h1>
+                <p class="section-subtitle">Describe how you're feeling and our AI will help identify possible conditions</p>
+                
+                <div class="chat-container card-hover">
+                    <div class="chat-header">
+                        <div class="bot-avatar float">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="chat-title">
+                            <h2>Health Assistant</h2>
+                            <p id="chatSubtitle">I'm here to help analyze your symptoms</p>
+                        </div>
+                        <div class="location-indicator" id="locationIndicator" style="display: none;">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message bot-message">
+                            <div class="message-content">
+                                <p>👋 Hello! I'm your AI Health Assistant. Please describe your symptoms, and I'll help identify possible conditions.</p>
+                                <div class="suggestion-chips">
+                                    <span class="suggestion-chip">I have a headache</span>
+                                    <span class="suggestion-chip">Fever and chills</span>
+                                    <span class="suggestion-chip">Stomach pain</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Loading Indicator -->
+                    <div id="loadingIndicator">
+                        <div class="loading-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="chat-input">
+                        <input type="text" id="userInput" placeholder="Describe your symptoms here..." autocomplete="off">
+                        <button id="sendButton" class="btn-hover">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Send</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="results-container fade-in" id="resultsContainer" style="display: none;">
+                    <h2><i class="fas fa-diagnoses"></i> Possible Conditions</h2>
+                    <div class="results-grid" id="resultsGrid">
+                        <!-- Results will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <div class="container">
+                <h1 class="section-title">About <span class="text-gradient">HealthAI</span></h1>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 style="color: #667eea; margin-bottom: 20px;">🏥 Your AI-Powered Health Companion</h2>
+                        <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">HealthAI is an advanced symptom checker powered by machine learning and trained on a comprehensive medical database of <strong>263 diseases</strong>. Our AI analyzes your symptoms and provides instant, accurate health insights.</p>
+                        
+                        <h3 style="color: #764ba2; margin: 25px 0 15px;">✨ Key Features</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="padding: 10px 0; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: #2ecc71;"></i>
+                                <span><strong>97% Accuracy:</strong> Trained on real medical data</span>
+                            </li>
+                            <li style="padding: 10px 0; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: #2ecc71;"></i>
+                                <span><strong>Location-Based:</strong> Find nearby doctors instantly</span>
+                            </li>
+                            <li style="padding: 10px 0; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: #2ecc71;"></i>
+                                <span><strong>First Aid Guidance:</strong> Immediate remedies for common conditions</span>
+                            </li>
+                            <li style="padding: 10px 0; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: #2ecc71;"></i>
+                                <span><strong>24/7 Available:</strong> Get health insights anytime, anywhere</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="stats" style="margin-top: 30px;">
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="263">263</span>
+                                <span class="stat-label">Diseases Covered</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="97">97</span>
+                                <span class="stat-label">% Accuracy Rate</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="24">24</span>
+                                <span class="stat-label">/7 Available</span>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 30px; padding: 20px; background: linear-gradient(135deg, rgba(102, 126, 234, 0.05), rgba(118, 75, 162, 0.05)); border-radius: 15px; border-left: 4px solid #667eea;">
+                            <p style="margin: 0; color: #666; font-size: 0.95rem;">
+                                <i class="fas fa-info-circle" style="color: #667eea; margin-right: 8px;"></i>
+                                <strong>Note:</strong> HealthAI is designed to provide preliminary health information. Always consult with qualified healthcare professionals for proper diagnosis and treatment.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div style="position: relative; width: 100%; max-width: 500px; margin: 0 auto;">
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&h=500&fit=crop" 
+                                 alt="Medical AI Technology" 
+                                 style="width: 100%; border-radius: 20px; box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);">
+                            <div style="position: absolute; bottom: -20px; right: -20px; background: linear-gradient(135deg, #667eea, #764ba2); padding: 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                                <i class="fas fa-robot" style="color: white; font-size: 3rem;"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <div class="container">
+                <h1 class="section-title">Get In <span class="text-gradient">Touch</span></h1>
+                <p style="text-align: center; font-size: 1.1rem; color: #666; max-width: 600px; margin: 0 auto 40px;">Have questions or feedback? We'd love to hear from you. Our team is here to help!</p>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-card card-hover" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));">
+                            <i class="fas fa-envelope" style="color: #667eea; font-size: 2.5rem;"></i>
+                            <h3>Email Support</h3>
+                            <p style="color: #667eea; font-weight: 600;">support@healthai.com</p>
+                            <small style="color: #999;">Response within 24 hours</small>
+                        </div>
+                        <div class="contact-card card-hover" style="background: linear-gradient(135deg, rgba(46, 204, 113, 0.1), rgba(39, 174, 96, 0.1));">
+                            <i class="fas fa-phone" style="color: #2ecc71; font-size: 2.5rem;"></i>
+                            <h3>24/7 Helpline</h3>
+                            <p style="color: #2ecc71; font-weight: 600;">+1 (800) HEALTH-AI</p>
+                            <small style="color: #999;">Available round the clock</small>
+                        </div>
+                        <div class="contact-card card-hover" style="background: linear-gradient(135deg, rgba(252, 70, 107, 0.1), rgba(253, 29, 29, 0.1));">
+                            <i class="fas fa-map-marker-alt" style="color: #fc466b; font-size: 2.5rem;"></i>
+                            <h3>Visit Us</h3>
+                            <p style="color: #fc466b; font-weight: 600;">Silicon Valley, CA</p>
+                            <small style="color: #999;">By appointment only</small>
+                        </div>
+                    </div>
+                    <form class="contact-form card-hover">
+                        <h3>Send us a Message</h3>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-hover">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>HealthAI</h3>
+                <p>Your trusted health companion powered by artificial intelligence.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" data-page="home">Home</a></li>
+                    <li><a href="#" data-page="predict">Symptom Checker</a></li>
+                    <li><a href="#" data-page="about">About Us</a></li>
+                    <li><a href="#" data-page="contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for health tips and updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email">
+                    <button type="submit" class="btn-hover"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2023 HealthAI. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            <p class="disclaimer">⚠️ <strong>Disclaimer:</strong> This is an AI-powered assistant and not a substitute for professional medical advice. Always consult a healthcare provider for medical concerns.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top btn-hover">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
