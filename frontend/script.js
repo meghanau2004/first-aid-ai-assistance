@@ -13,7 +13,7 @@ const loadingIndicator = document.getElementById('loadingIndicator');
 // API Configuration
 const API_URL = window.location.hostname === 'localhost' 
     ? 'http://localhost:5000/predict' 
-    : 'https://your-backend-url.onrender.com/predict'; // Update this after deploying backend
+    : 'https://healthai-backend-9mz8.onrender.com/predict'; // Update this after deploying backend
 
 // Chat state
 let isChatOpen = false;
